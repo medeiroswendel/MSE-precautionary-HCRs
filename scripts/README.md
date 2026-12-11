@@ -120,3 +120,26 @@ The ICES rule is now `iamse::def.hcr.spict.ices()`; the local `make.hcr()` it gr
 * Length-dependent natural mortality would be a realistic extra scenario.
 * Alternative `Blim` definitions: `02_condition_oms.R` uses `0.2*B0`, `05_analyse.R` explores `0.3*Bmsy`, neither accounts for the shape of the production curve.
 * For one species the SPiCT assessment used is `model6`, not `model7` — check `../data/Full Results/`.
+
+## Downloading the repository
+
+The SPiCT assessment objects are stored using Git Large File Storage
+(Git LFS) due to their file sizes. To ensure that all input files are
+downloaded correctly, install [Git LFS](https://git-lfs.com/) before
+cloning the repository.
+
+Once Git LFS is installed, run the following commands:
+
+```bash
+git lfs install
+git clone https://github.com/medeiroswendel/MSE-precautionary-HCRs.git
+cd MSE-precautionary-HCRs
+git lfs pull
+```
+
+The four SPiCT assessment objects require approximately 821 MB of disk
+space and are stored in the `data/SPiCT/` directory.
+
+These files are required for conditioning the operating models.
+The original directory structure should be preserved to ensure that
+the R scripts can access the input files correctly.
