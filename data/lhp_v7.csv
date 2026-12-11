@@ -1,0 +1,57 @@
+,SBR,BRF,FOR,RPG,Source
+a,0.0172,0.014,0.0085,0.0388,
+b,3.047,3.058,3.069,2.856,
+Age max,16,32,18,17,
+Linf,55.7,54.81,79.6,63.96,
+K,0.12,0.06,0.09,0.14,
+T0,-1.46,-2.29,-1.88,-0.99,
+Lmax,64,56,87,77,
+Lmat,29,28.1,39.75,26.7,
+L95,31.9,30.91,43.725,29.37,
+Age mat,4.5,5,4,4.5,
+Steepness_1,0.6,0.6,0.6,0.6,
+Fecundity,73-1500,32-428,321-14993,49-489,
+Spawning Season,Jan-Apr,Dec-Mar,Nov-Dec,Mar-Jun,
+M,0.3,0.27,0.34,0.28,average over multiple empirical relationships
+SL50,30.38,29.02,39.76,27.12,
+SL95,31.98,30.67,51.24,29.37,
+Minimum landing size,33,30,NA,30,
+SigR_1,0.526,0.42,0.339,0.442,FishLife
+Rho_1,0.406,0.709,0.493,0.582,FishLife
+SigR_2,0.777,0.778,0.748,0.777,Thorson et al. 2014
+Rho_2,0.466,0.439,0.404,0.466,Thorson et al. 2014
+Steepness_2,0.734,0.701,0.685,0.6,WKLife
+Steepness_3,0.73,0.72,0.63,0.73,FishLife
+r_prior_1,0.25,0.2,0.32,0.24,spict assessment
+r_prior_2,0.46,0.15,0.21,0.46,FishLife (Thorson et al. 2019)
+r_prior_3,0.23,0.15,0.17,0.28,based on OM
+bkfrac_prior_1,0.79,0.79,0.86,0.79,spict assessment
+r_prior_4,0.2,0.13,0.28,0.22,SPMpriors new lhp
+R0,120000,50000,120000,10000,
+gen_time,12,20,13,11,baseline scenario generation times (sensitivity scenarios might have slightly different generation times)
+gen_time_2,24,39,26,23,
+gen_time_3,36,59,39,34,
+gen_time_4,48,78,52,46,
+leslie_r,0.234,0.148,0.168,0.281,
+sdc,0.15,0.15,0.15,0.15,
+sde,0.3,0.3,0.3,0.3,
+sdi,0.3,0.3,0.3,0.3,
+cv_len,0.15,0.15,0.15,0.15,
+sdc_high,0.15,0.15,0.15,0.15,
+sdc_low,0.05,0.05,0.05,0.05,
+sde_high,0.3,0.3,0.3,0.3,
+sd_low,0.1,0.1,0.1,0.1,
+h_high,0.88,0.86,0.76,0.88,
+h_low,0.58,0.58,0.5,0.58,
+m_mean,0.3,0.27,0.34,0.28,without age = 0 and age = 1
+m_mean_high,0.45,0.4,0.51,0.42,without age = 0 and age = 1
+m_mean_low,0.04,0.03,0.04,0.04,without age = 0 and age = 1
+nyC,45,45,45,45,
+nyE,30,30,30,30,
+nyE_high,45,45,45,45,same time series length
+nyE_low,20,20,20,20,same as assessment (but real assessment longer catch time series which has a lot of contrast)
+m_k,2.5,4.5,3.78,2,
+M_emp_median,0.23,0.168,0.29,0.31,
+M_emp_mean,0.3,0.2,0.28,0.3,
+M_gislason_mean,0.29,0.167,0.23,0.29,
+M_gislason_mean_iamse,0.35,0.18,0.4,0.38,
